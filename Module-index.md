@@ -1,4 +1,4 @@
-# Module liste #
+# Module list #
 * [AQLBabel](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLBabel)
 * [AQLBlessures](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLBlessures)
 * [AQLCharacters](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLCharacters)
