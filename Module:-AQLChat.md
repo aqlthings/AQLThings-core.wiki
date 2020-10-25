@@ -20,19 +20,35 @@ Each channel is made up of a **name** (ex: `Local`), a **nickname** or shorthand
 The format describes how the message will be displayed in game. It can contains special patterns that will be replaced when the message is sent.
 
 Here is a small list of those patterns:
-* `{color}`: channel color, all text placed after this will be written in this color.
-* `{nick}`: channel nickname (or shorthand), it can be usefull to show players which channel the message was sent to.
-* `{sender_color}`: the player color (based on it's rank)
-* `{sender_prefix}`: the player rank prefix (based on it's rank)
-* `{sender_suffix}`: the player rank suffix (based on it's rank)
-* `{sender_name}`: the player name (Username)
-* `{sender}`: the decorated player name (based on it's rank), this is the same as: `{sender_prefix}{sender_color}{sender_name}{sender_suffix}`
-* `{sender_rp}`: the role-play name of the player (also called display name by minecraft)
+- `{color}`: channel color, all text placed after this will be written in this color.
+- `{nick}`: channel nickname (or shorthand), it can be usefull to show players which channel the message was sent to.
+- `{sender_color}`: the player color (based on it's rank)
+- `{sender_prefix}`: the player rank prefix (based on it's rank)
+- `{sender_suffix}`: the player rank suffix (based on it's rank)
+- `{sender_name}`: the player name (Username)
+- `{sender}`: the decorated player name (based on it's rank), this is the same as: `{sender_prefix}{sender_color}{sender_name}{sender_suffix}`
+- `{sender_rp}`: the role-play name of the player (also called display name by minecraft)
 
 A channel can also have a **distance**, if this distance is greater than zero the message will only be sent to the players in a radius around the sender. This distance is expressed in blocks.
 
+You can configure as many channels as you like. Every channel has it's own permissions, they are detailed in the Permissions section.
+
 ## Usage ##
-_TODO_
+Once your chat channels are configured you a ready to use them.
+
+The chat system relies on one command `ch`.
+
+A list of configured channels is available via the `/ch list` command.
+
+To select the channel you are speaking in you can use the `/ch <channel>` command where `<channel>` is either a channel name or a channel nickname.
+
+Using this command will make you join the channel and select it. Joining a channel means that you will receive messages sent to it. Once a channel is selected every chat message you send (except commands) will be sent to the selected channel.
+
+You can leave a channel using `/ch leave <channel>` in order not to receive message in the channel. If you want to rejoin a channel that you left you can use the `/ch join <channel>` to join a channel without selecting it.
+
+If you have the correct permissions you can also ban players from a channel, doing so will kick the player from the channel. The player won't be able to read or to send message to the given channel. The command is `/ch ban <player> <channel>`, you can also remove a ban with `/ch unban <player> <channel>`.
+
+When speaking it can be annoying to have to change channel every-time, that's why you can send a one-time message to a specific channel by prefix your message with the channel nickname: `/<nick> <message>`. Example: `/l Hey, you there !`. This will send a message to the chosen channel without selecting it.
 
 ## Permissions ##
 _TODO_
