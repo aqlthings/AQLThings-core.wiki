@@ -1,6 +1,7 @@
 # Module list #
 * [AQLBabel](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLBabel)
 * [AQLBlessures](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLBlessures)
+* [AQLCalendar](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLCalendar)
 * [AQLCharacters](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLCharacters)
 * [AQLChat](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLChat)
 * [AQLDonjon](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLDonjon)
@@ -15,7 +16,6 @@
 * [AQLPlaces](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLPlaces)
 * [AQLRandoms](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLRandoms)
 * [AQLRegionBorder](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLRegionBorder)
-* [AQLSeason](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLSeason)
 * [AQLStaff](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLStaff)
 * [AQLVanish](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLVanish)
 * [AQLVox](https://github.com/aquilon-fr/AquilonThings/wiki/Module:-AQLVox)
