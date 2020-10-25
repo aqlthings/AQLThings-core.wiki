@@ -50,5 +50,16 @@ If you have the correct permissions you can also ban players from a channel, doi
 
 When speaking it can be annoying to have to change channel every-time, that's why you can send a one-time message to a specific channel by prefix your message with the channel nickname: `/<nick> <message>`. Example: `/l Hey, you there !`. This will send a message to the chosen channel without selecting it.
 
+This module also provides a command for command block usage `/qmsg <target> <message>`. The target can be any player or `*` to send to all players.
+
+All chat messages can contain minecraft formatting codes using the `&` character. They will be translated in to colors and formatting if you are allowed to use formatting. Example: `&4Important: &7The guard stops you`
+
 ## Permissions ##
-_TODO_
+Permissions are configured per channel.
+
+`aqlthings.chat.channel.<channel>.read`: Read channel messages  
+`aqlthings.chat.channel.<channel>.speak`: Send messages in the channel  
+`aqlthings.chat.channel.<channel>.join`: Ability to join the channel  
+`aqlthings.chat.channel.<channel>.leave`: Ability to leave the channel  
+`aqlthings.chat.channel.<channel>.format`: Ability to add formatting to messages in this channel  
+`aqlthings.chat.channel.<channel>.ban`: Ability to ban and un-ban players from the channel  
