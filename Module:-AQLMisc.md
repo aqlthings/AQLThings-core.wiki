@@ -31,3 +31,6 @@ If set to a number higher than 0, if a player gets killed, there is a chance of 
 
 ### `death.messageRadius` ###
 If set to a non-negative number only player within the chosen radius (and staff with the `aqlthings.warning.aqlmisc` permission) will see the death message.
+
+### Premium players ###
+If a player has the `aqlthings.premium` permission it can't be kicked.
