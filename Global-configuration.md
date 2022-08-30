@@ -8,6 +8,13 @@ Some settings are managed globally, they are detailed here.
 `database.base`: Name of the base to use  
 `database.secure`: Whether to enable certificate validation or not (default: enabled)  
 
+## Enabled modules ##
+The list of enabled modules is set under the `modules.enable` setting.
+
+AQLVox (API module) is enabled with the `modules.aqlvox.enabled` setting (default: enabled).
+
+**Note**: The module loading mechanism is currently being reworked, modules will soon be loaded just like standard plugins by dropping them in the correct folder.
+
 ## Ranks ##
 Here you can specify the ranks and their associated display options.
 
