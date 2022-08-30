@@ -15,5 +15,7 @@ You can add modifiers to the result like so: `/random 100 -9 +2 +1`. This way yo
 
 If the skills feature is enabled you can also roll with a skill short name like `/random INT -1`. This will roll a default size dice (20) with the INT skill modifiers for the selected character and an additional malus of 1.
 
+Any roll can be made secret by appending either `secret` or `privé` at the end (ex: `/random 20 +2 secret`). This way only you and the allowed players will be able to see the result. To control who is allowed to see the result of the secret rolls, look at the permissions bellow.
+
 ## Permissions ##
 `aqlthings.random.secret`: Allows player to see secret rolls of other users
