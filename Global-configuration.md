@@ -1,7 +1,7 @@
 Some settings are managed globally, they are detailed here.
 
 ## Database ##
-__TODO__
+_TODO_
 
 ## Ranks ##
 Here you can specify the ranks and their associated display options.
