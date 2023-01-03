@@ -3,6 +3,8 @@ Need a configurable chat system ? AQLChat is the solution.
 ## Configuration ##
 In order to use the chat system you have to configure channels.
 
+For instance, one can create a "whispering" channel **w** with a distance of 3 blocks. Only players very close to one another will receive the broadcasted message. This can be used for description, event, or ambient channels.
+
 Channels are configured in the main AquilonThings config file (`plugins/AquilonThings/config.yml`) under the `channels` key.
 
 **Example:**
