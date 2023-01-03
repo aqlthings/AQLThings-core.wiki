@@ -62,3 +62,8 @@ Change the selected language with this command:
 ## Permissions ##
 
 _TODO_
+
+### Exceptions ###
+
+A player (admin) with a permissions to read a language will read any messages without obfuscation.
+No global message and no technical message are obfuscated.
